@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Careers at OGS | Onward Global Solutions</title>
+  <meta name="description" content="Open roles at Onward Global Solutions (OGS) in Chennai and Bengaluru: accounting, Business Central, Power BI and client account management.">
+  <meta name="robots" content="noindex, nofollow"><!-- Draft under review: keeps search engines from listing it. REMOVE AT LAUNCH. -->
+  <meta name="theme-color" content="#120F30">
+  <link rel="icon" href="assets/ogs-logo-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!--
+    Careers page (draft, 8 December 2026)
+    - Role descriptions are DRAFT copy for HR to review. Years of experience, locations and shifts are marked [PLACEHOLDER] / [TO CONFIRM].
+    - Benefits are not decided: kept as placeholders (see CLAUDE.md).
+    - Hiring process is kept generic on purpose (no steps or timelines).
+    - The application form is NOT connected yet. It needs a form backend that emails each application, with the resume attached, to HR.
+  -->
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/ogs-logo-stacked-white.svg" width="312" height="130" alt="Onward Global Solutions, home">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="about.html">About OGS</a></li>
+          <li><a href="what-we-do.html">What we do</a></li>
+          <li><a href="life-at-ogs.html">Life at OGS</a></li>
+          <li><a href="careers.html" aria-current="page">Careers</a></li>
+          <li><a href="hiring-faq.html">Hiring and FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Careers hero ===== -->
+    <section class="careers-hero">
+      <div class="wrap careers-hero-grid">
+        <div class="careers-hero-copy">
+          <p class="eyebrow">Careers at OGS</p>
+          <h1>Build your career in finance, data, ERP and AI</h1>
+          <p class="lede">Join the teams in Chennai and Bengaluru who deliver accounting, Power BI analytics, Business Central ERP and AI-led automation for SMBs across the USA and Canada.</p>
+          <div class="hero-actions">
+            <a class="btn btn-orange" href="#roles">See open roles</a>
+            <a class="btn btn-glass" href="#apply">Apply now</a>
+          </div>
+        </div>
+
+        <div class="careers-collage" aria-hidden="true">
+          <img class="collage-a" src="assets/images/service-financial.jpg" width="1200" height="675" alt="">
+          <img class="collage-b" src="assets/images/service-consulting.jpg" width="1376" height="768" alt="">        </div>
+      </div>
+
+      <!-- Confirmed facts only -->
+      <div class="wrap">
+        <ul class="careers-facts">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <span><strong>Two delivery centres</strong> Chennai and Bengaluru</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+            <span><strong>Hybrid, full-time</strong> Office and home working</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span><strong>Day, mid and night shifts</strong> Some teams work US hours</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            <span><strong>North American clients</strong> Across the USA and Canada</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Open roles ===== -->
+    <section id="roles" class="section roles">
+      <div class="wrap">
+        <div class="roles-head">
+          <div class="section-head">
+            <h2>Open roles</h2>
+            <p>Find a role that matches your skills. Filter by team or city, open a role to read the details, then apply online.</p>
+          </div>
+        </div>
+
+        <div class="role-filters" role="group" aria-label="Filter roles">
+          <div class="filter-group">
+            <span class="filter-label" id="filter-team-label">Team</span>
+            <div class="filter-pills" role="group" aria-labelledby="filter-team-label">
+              <button class="pill" type="button" data-filter="team" data-value="all" aria-pressed="true">All teams</button>
+              <button class="pill" type="button" data-filter="team" data-value="accounting" aria-pressed="false">Accounting</button>
+              <button class="pill" type="button" data-filter="team" data-value="systems" aria-pressed="false">Finance Systems &amp; Reporting</button>
+              <button class="pill" type="button" data-filter="team" data-value="client" aria-pressed="false">Client Account Management</button>
+              <button class="pill" type="button" data-filter="team" data-value="tech-ai" aria-pressed="false">Technology &amp; AI</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label" id="filter-city-label">City</span>
+            <div class="filter-pills" role="group" aria-labelledby="filter-city-label">
+              <button class="pill" type="button" data-filter="city" data-value="all" aria-pressed="true">All cities</button>
+              <button class="pill" type="button" data-filter="city" data-value="bengaluru" aria-pressed="false">Bengaluru</button>
+              <button class="pill" type="button" data-filter="city" data-value="chennai" aria-pressed="false">Chennai</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="roles-count" aria-live="polite"><span data-role-count>4 roles</span></p>
+
+        <!-- data-city lists the cities each role is open in. [TO CONFIRM: city for each role]; both are set for now. -->
+        <div class="role-list">
+
+          <article class="role" data-team="accounting" data-city="chennai bengaluru">
+            <div class="role-main">
+              <p class="role-team">Accounting</p>
+              <h3 class="role-title">Account Executive</h3>
+              <p class="role-summary">Keep client books accurate and up to date, from daily transactions to month-end close, for SMBs in the USA and Canada.</p>
+              <ul class="role-meta">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chennai or Bengaluru</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Hybrid, full-time</li>
+              </ul>
+            </div>
+            <div class="role-actions">
+              <a class="btn btn-orange role-apply" href="#apply" data-apply="Account Executive">Apply<span class="sr-only"> for Account Executive</span></a>
+            </div>
+            <details class="role-details">
+              <summary>Role details</summary>
+              <div class="role-details-body">
+                <div>
+                  <h4>What you'll do</h4>
+                  <ul>
+                    <li>Record and review day-to-day transactions in the general ledger</li>
+                    <li>Prepare bank, credit card and balance sheet reconciliations</li>
+                    <li>Support month-end and year-end close using documented procedures</li>
+                    <li>Process accounts payable and receivable, and follow up on open items</li>
+                    <li>Work in QuickBooks Online, NetSuite or Business Central, depending on the client</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What you'll bring</h4>
+                  <ul>
+                    <li>A degree in commerce, accounting or finance</li>
+                    <li><span class="ph">[PLACEHOLDER: years of experience]</span> in accounting or bookkeeping</li>
+                    <li>A sound grasp of accounting principles; knowledge of US GAAP is a plus</li>
+                    <li>Confidence with Excel and accounting software</li>
+                    <li>Clear written English for working with North American teams</li>
+                  </ul>
+                </div>
+                <p class="role-note">Shift: <span class="ph">[TO CONFIRM: day, mid or night shift]</span> · Location: <span class="ph">[TO CONFIRM: city]</span></p>
+              </div>
+            </details>
+          </article>
+
+          <article class="role" data-team="systems" data-city="chennai bengaluru">
+            <div class="role-main">
+              <p class="role-team">Finance Systems &amp; Reporting</p>
+              <h3 class="role-title">Business Central Specialist</h3>
+              <p class="role-summary">Configure, extend and support Microsoft Dynamics 365 Business Central for clients moving to the platform or growing on it.</p>
+              <ul class="role-meta">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chennai or Bengaluru</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Hybrid, full-time</li>
+              </ul>
+            </div>
+            <div class="role-actions">
+              <a class="btn btn-orange role-apply" href="#apply" data-apply="Business Central Specialist">Apply<span class="sr-only"> for Business Central Specialist</span></a>
+            </div>
+            <details class="role-details">
+              <summary>Role details</summary>
+              <div class="role-details-body">
+                <div>
+                  <h4>What you'll do</h4>
+                  <ul>
+                    <li>Configure core and advanced Business Central modules to fit each client's processes</li>
+                    <li>Plan and carry out data migration from legacy systems</li>
+                    <li>Run user acceptance testing and support clients through go-live</li>
+                    <li>Set up and support extensions and integrations such as Continia and Avalara</li>
+                    <li>Document configurations and train client users</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What you'll bring</h4>
+                  <ul>
+                    <li><span class="ph">[PLACEHOLDER: years of experience]</span> with Business Central or Dynamics NAV</li>
+                    <li>A good understanding of finance, inventory or manufacturing processes</li>
+                    <li>Experience with configuration; AL development is a plus</li>
+                    <li>Methodical problem solving and clear documentation</li>
+                    <li>Microsoft Business Central certification is an advantage</li>
+                  </ul>
+                </div>
+                <p class="role-note">Shift: <span class="ph">[TO CONFIRM: day, mid or night shift]</span> · Location: <span class="ph">[TO CONFIRM: city]</span></p>
+              </div>
+            </details>
+          </article>
+
+          <article class="role" data-team="systems" data-city="chennai bengaluru">
+            <div class="role-main">
+              <p class="role-team">Finance Systems &amp; Reporting</p>
+              <h3 class="role-title">Power BI Developer</h3>
+              <p class="role-summary">Turn client finance and operations data into Power BI dashboards and KPI reports that management teams rely on.</p>
+              <ul class="role-meta">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chennai or Bengaluru</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Hybrid, full-time</li>
+              </ul>
+            </div>
+            <div class="role-actions">
+              <a class="btn btn-orange role-apply" href="#apply" data-apply="Power BI Developer">Apply<span class="sr-only"> for Power BI Developer</span></a>
+            </div>
+            <details class="role-details">
+              <summary>Role details</summary>
+              <div class="role-details-body">
+                <div>
+                  <h4>What you'll do</h4>
+                  <ul>
+                    <li>Build and maintain Power BI dashboards and reports</li>
+                    <li>Model data from Business Central, NetSuite, QuickBooks Online and other sources</li>
+                    <li>Write DAX measures and Power Query transformations</li>
+                    <li>Work with the accounting teams on KPI frameworks and management reporting packs</li>
+                    <li>Keep refresh schedules, security and documentation in order</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What you'll bring</h4>
+                  <ul>
+                    <li><span class="ph">[PLACEHOLDER: years of experience]</span> building Power BI reports</li>
+                    <li>Strong DAX, Power Query and data modelling skills</li>
+                    <li>Working knowledge of SQL</li>
+                    <li>An understanding of financial statements is a strong plus</li>
+                    <li>Attention to detail and clear communication</li>
+                  </ul>
+                </div>
+                <p class="role-note">Shift: <span class="ph">[TO CONFIRM: day, mid or night shift]</span> · Location: <span class="ph">[TO CONFIRM: city]</span></p>
+              </div>
+            </details>
+          </article>
+
+          <article class="role" data-team="client" data-city="chennai bengaluru">
+            <div class="role-main">
+              <p class="role-team">Client Account Management</p>
+              <h3 class="role-title">Client Account Manager</h3>
+              <p class="role-summary">Be the dedicated contact for a group of North American clients, and make sure their work is delivered on time and to standard.</p>
+              <ul class="role-meta">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chennai or Bengaluru</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Hybrid, full-time</li>
+              </ul>
+            </div>
+            <div class="role-actions">
+              <a class="btn btn-orange role-apply" href="#apply" data-apply="Client Account Manager">Apply<span class="sr-only"> for Client Account Manager</span></a>
+            </div>
+            <details class="role-details">
+              <summary>Role details</summary>
+              <div class="role-details-body">
+                <div>
+                  <h4>What you'll do</h4>
+                  <ul>
+                    <li>Act as the day-to-day point of contact for your clients</li>
+                    <li>Plan and coordinate work across the accounting, analytics and ERP teams</li>
+                    <li>Share weekly updates on KPIs, open items and financial health</li>
+                    <li>Track deadlines and quality, and raise issues early</li>
+                    <li>Investigate discrepancies and agree fixes that stop them happening again</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>What you'll bring</h4>
+                  <ul>
+                    <li><span class="ph">[PLACEHOLDER: years of experience]</span> in client service or account management, ideally in accounting or finance</li>
+                    <li>Excellent spoken and written English</li>
+                    <li>Comfort working with clients in North American time zones</li>
+                    <li>Strong organisation across several clients at once</li>
+                    <li>Accounting knowledge is strongly preferred</li>
+                  </ul>
+                </div>
+                <p class="role-note">Shift: <span class="ph">[TO CONFIRM: day, mid or night shift]</span> · Location: <span class="ph">[TO CONFIRM: city]</span></p>
+              </div>
+            </details>
+          </article>
+
+          <div class="roles-empty" hidden>
+            <p><strong>No roles match these filters.</strong> Try another team or city, or send us a general application.</p>
+            <a class="text-link" href="#apply" data-apply="General application">Send a general application</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why join OGS (benefits not decided: placeholders) ===== -->
+    <section class="section why-join">
+      <div class="wrap">
+        <div class="section-head center">
+          <h2>Why join OGS</h2>
+          <p>Work on real finance and technology problems for growing businesses, with the structure and support to do it well.</p>
+        </div>
+        <div class="why-grid">
+          <article class="why-card">
+            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+            <h3>International clients</h3>
+            <p>Work directly on the books, reports and systems of SMBs across the USA and Canada.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+            <h3>Modern platforms</h3>
+            <p>Build skills in Business Central, Power BI, NetSuite, QuickBooks Online, Power Platform and Avalara.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20H3z"/><path d="M9 20v-6h6v6"/></svg></span>
+            <h3>Hybrid working</h3>
+            <p>Full-time roles that combine time in our delivery centres with working from home.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H4z"/><path d="M8 20h8M9 10h6"/></svg></span>
+            <h3>Clear ways of working</h3>
+            <p>Documented procedures, review checks and project managers who keep the work on track.</p>
+          </article>
+          <article class="why-card is-placeholder">
+            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5z"/><path d="M7 10.5V15c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></svg></span>
+            <h3><span class="ph">[PLACEHOLDER: benefit]</span></h3>
+            <p><span class="ph">[PLACEHOLDER: e.g. training and certification support]</span></p>
+          </article>
+          <article class="why-card is-placeholder">
+            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span>
+            <h3><span class="ph">[PLACEHOLDER: benefit]</span></h3>
+            <p><span class="ph">[PLACEHOLDER: e.g. health and wellbeing]</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How we hire (generic) + recruitment fraud notice ===== -->
+    <section class="section hiring">
+      <div class="wrap hiring-grid">
+        <div class="hiring-copy">
+          <h2>How we hire</h2>
+          <p>We keep hiring simple and fair. Our HR team reviews every application and contacts you if your experience matches an open role.</p>
+          <a class="text-link" href="hiring-faq.html">Read the hiring FAQ</a>
+        </div>
+        <aside class="fraud-card" aria-labelledby="fraud-title">
+          <span class="fraud-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3 id="fraud-title">OGS never charges fees</h3>
+          <p>We never ask for money at any stage of hiring. Genuine emails from OGS come only from <span class="ph ph-on-dark">[PLACEHOLDER: official email domain]</span>.</p>
+          <a class="fraud-link" href="fraud-notice.html">Read our recruitment fraud notice</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== Application form =====
+         NOT CONNECTED YET: needs a form backend that emails each application, with the resume attached, to HR's email address. -->
+    <section id="apply" class="section apply">
+      <div class="wrap apply-grid">
+        <div class="apply-intro">
+          <p class="eyebrow eyebrow-dark">Apply</p>
+          <h2>Apply to OGS</h2>
+          <p>Choose a role, tell us a little about yourself and attach your resume. Don't see the right role? Pick "General application" to send your resume to our HR team.</p>
+          <ul class="apply-points">
+            <li>Apply for a listed role or send a general application</li>
+            <li>Your application goes straight to our HR team</li>
+            <li>PDF or Word resume, up to 5 MB</li>
+          </ul>
+        </div>
+
+        <form class="apply-form" action="#" method="post" enctype="multipart/form-data" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="field-error" id="f-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+              <p class="field-error" id="f-email-err"></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
+              <p class="field-error" id="f-phone-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-role">Role <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-role" name="role" required>
+                <option value="">Choose a role</option>
+                <option>Account Executive</option>
+                <option>Business Central Specialist</option>
+                <option>Power BI Developer</option>
+                <option>Client Account Manager</option>
+                <option>General application</option>
+              </select>
+              <p class="field-error" id="f-role-err"></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-city">Preferred city</label>
+              <select id="f-city" name="city">
+                <option>Either city</option>
+                <option>Bengaluru</option>
+                <option>Chennai</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-exp">Years of experience</label>
+              <select id="f-exp" name="experience">
+                <option>Fresher</option>
+                <option>Less than 2 years</option>
+                <option>2 to 5 years</option>
+                <option>5 to 10 years</option>
+                <option>More than 10 years</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-linkedin">LinkedIn profile <span class="optional">(optional)</span></label>
+            <input id="f-linkedin" name="linkedin" type="url" inputmode="url" placeholder="https://www.linkedin.com/in/your-name">
+            <p class="field-error" id="f-linkedin-err"></p>
+          </div>
+
+          <div class="field">
+            <span class="label" id="f-resume-label">Resume <span class="req" aria-hidden="true">*</span></span>
+            <label class="file-drop" for="f-resume">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+              <span class="file-drop-text"><strong>Choose a file</strong> or drag it here</span>
+              <span class="file-drop-hint">PDF, DOC or DOCX, up to 5 MB</span>
+            </label>
+            <input id="f-resume" class="file-input" name="resume" type="file" accept=".pdf,.doc,.docx" aria-labelledby="f-resume-label" required>
+            <p class="field-error" id="f-resume-err"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-note">Anything you'd like to add? <span class="optional">(optional)</span></label>
+            <textarea id="f-note" name="note" rows="4"></textarea>
+          </div>
+
+          <div class="field field-check">
+            <input id="f-consent" name="consent" type="checkbox" required>
+            <label for="f-consent">I agree that OGS may store and use my details to assess my application, as described in the <a href="privacy.html">privacy policy</a>. <span class="req" aria-hidden="true">*</span></label>
+            <p class="field-error" id="f-consent-err"></p>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-orange" type="submit">Submit application</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Closing band ===== -->
+    <section class="closing">
+      <div class="closing-frame">
+        <img class="closing-photo" src="assets/images/gdc-bangalore.webp" width="2000" height="857" loading="lazy" decoding="async" alt="">
+        <div class="closing-shade" aria-hidden="true"></div>
+        <div class="wrap closing-content">
+          <h2><span>Grow with OGS.</span></h2>
+          <p>Find out more about our teams, our delivery centres and what it's like to work here.</p>
+          <div class="closing-actions">
+            <a class="btn btn-orange" href="life-at-ogs.html">Life at OGS</a>
+            <a class="btn btn-glass" href="hiring-faq.html">Hiring and FAQ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-card">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <img class="brand-logo-footer" src="assets/ogs-logo-horizontal-white.svg" width="353" height="42" alt="Onward Global Solutions, home">
+            </a>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer">
+            <ul>
+              <li><a href="about.html">About OGS</a></li>
+              <li><a href="what-we-do.html">What we do</a></li>
+              <li><a href="life-at-ogs.html">Life at OGS</a></li>
+              <li><a href="careers.html">Careers</a></li>
+            </ul>
+            <ul>
+              <li><a href="hiring-faq.html">Hiring and FAQ</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="fraud-notice.html">Recruitment fraud notice</a></li>
+              <li><a href="privacy.html">Privacy policy</a></li>
+            </ul>
+          </nav>
+
+          <div class="footer-details">
+            <p class="ph ph-on-dark">[PLACEHOLDER: registered company name]</p>
+            <p class="ph ph-on-dark">[PLACEHOLDER: HR email]</p>
+            <p class="ph ph-on-dark">[PLACEHOLDER: general email]</p>
+          </div>
+        </div>
+        <div class="footer-base">
+          <p>&copy; <span data-year>2026</span> Onward Global Solutions</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
