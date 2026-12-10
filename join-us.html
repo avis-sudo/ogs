@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Careers at OGS | Onward Global Solutions</title>
-  <meta name="description" content="Open roles at Onward Global Solutions (OGS) in Chennai and Bengaluru: accounting, Business Central, Power BI and client account management.">
+  <title>Join us | Onward Global Solutions</title>
+  <meta name="description" content="Join Onward Global Solutions (OGS) in Chennai and Bengaluru: open roles in accounting, Business Central, Power BI and client account management.">
   <meta name="robots" content="noindex, nofollow"><!-- Draft under review: keeps search engines from listing it. REMOVE AT LAUNCH. -->
   <meta name="theme-color" content="#1D1848">
   <link rel="icon" href="assets/ogs-logo-icon.svg" type="image/svg+xml">
@@ -13,11 +13,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="page-join">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!--
-    Careers page (draft, 8 December 2026)
+    Join us page (formerly careers.html; layout follows implementconsultinggroup.com/join-us, with OGS's own copy)
     - Role descriptions are DRAFT copy for HR to review. Years of experience, locations and shifts are marked [PLACEHOLDER] / [TO CONFIRM].
     - Benefits are not decided: kept as placeholders (see CLAUDE.md).
     - Hiring process is kept generic on purpose (no steps or timelines).
@@ -37,12 +37,9 @@
 
       <nav id="site-nav" class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="about.html">About OGS</a></li>
           <li><a href="what-we-do.html">What we do</a></li>
-          <li><a href="life-at-ogs.html">Life at OGS</a></li>
-          <li><a href="careers.html" aria-current="page">Careers</a></li>
-          <li><a href="hiring-faq.html">Hiring and FAQ</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">Who we are</a></li>
+          <li><a href="join-us.html" aria-current="page">Join us</a></li>
         </ul>
       </nav>
     </div>
@@ -50,57 +47,65 @@
 
   <main id="main">
 
-    <!-- ===== Careers hero ===== -->
-    <section class="careers-hero">
-      <div class="wrap careers-hero-grid">
-        <div class="careers-hero-copy">
-          <h1>Build your career in finance, data, ERP and AI</h1>
-          <p class="lede">Join the teams in Chennai and Bengaluru who deliver accounting, Power BI analytics, Business Central ERP and AI-led automation for SMBs across the USA and Canada.</p>
-          <div class="hero-actions">
-            <a class="btn btn-orange" href="#roles">See open roles</a>
-            <a class="btn btn-glass" href="#apply">Apply now</a>
-          </div>
-        </div>
-
-        <div class="careers-collage" aria-hidden="true">
-          <img class="collage-a" src="assets/images/service-financial.jpg" width="1200" height="675" alt="">
-          <img class="collage-b" src="assets/images/service-consulting.jpg" width="1376" height="768" alt="">        </div>
-      </div>
-
-      <!-- Confirmed facts only -->
-      <div class="wrap">
-        <ul class="careers-facts">
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-            <span><strong>Two delivery centres</strong> Chennai and Bengaluru</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
-            <span><strong>Hybrid, full-time</strong> Office and home working</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <span><strong>Day, mid and night shifts</strong> Some teams work US hours</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-            <span><strong>North American clients</strong> Across the USA and Canada</span>
-          </li>
-        </ul>
+    <!-- ===== Hero: breadcrumb, large title, intro on the right ===== -->
+    <section class="ju-hero">
+      <div class="grid ju-hero-grid">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="join-us.html" aria-current="page">Join us</a></li>
+          </ol>
+        </nav>
+        <p class="ju-intro">We deliver accounting, Power BI analytics, Business Central ERP and AI-led automation for SMBs across the USA and Canada, from our Global Delivery Centres in Chennai and Bengaluru. If you want to build a career in finance, data, ERP or AI, we would like to hear from you.</p>
+        <h1>Join us</h1>
       </div>
     </section>
 
-    <!-- ===== Open roles ===== -->
-    <section id="roles" class="section roles">
-      <div class="wrap">
-        <div class="roles-head">
-          <div class="section-head">
-            <h2>Open roles</h2>
-            <p>Find a role that matches your skills. Filter by team or city, open a role to read the details, then apply online.</p>
-          </div>
-        </div>
+    <!-- ===== Photo with the chapters panel ===== -->
+    <section class="ju-photo">
+      <img src="assets/images/service-financial.jpg" width="1200" height="675" alt="Two accountants at a desk reviewing a spreadsheet and charts on a pair of monitors">
+      <nav class="chapters" aria-labelledby="chapters-title">
+        <h2 id="chapters-title" class="sr-only">Chapters</h2>
+        <ul>
+          <li><a href="#roles">See all open roles</a></li>
+          <li><a href="#why">Why join OGS</a></li>
+          <li><a href="#hiring">How we hire</a></li>
+          <li><a href="#apply">Apply</a></li>
+          <li><a href="fraud-notice.html">Recruitment fraud notice</a></li>
+        </ul>
+      </nav>
+    </section>
 
+    <!-- ===== Intro: heading left, text right ===== -->
+    <section class="section paper">
+      <div class="grid split-section">
+        <h2>Build your career in finance, data, ERP and AI</h2>
+        <div class="split-body">
+          <p>Our teams keep the books, build the reports and run the systems for growing businesses in North America. You work on real client work from your first week, alongside accountants, analysts, developers and client account managers.</p>
+          <dl class="fact-list">
+            <div><dt>Two delivery centres</dt><dd>Chennai and Bengaluru</dd></div>
+            <div><dt>Hybrid, full-time</dt><dd>Office and home working</dd></div>
+            <div><dt>Day, mid and night shifts</dt><dd>Some teams work US hours</dd></div>
+            <div><dt>North American clients</dt><dd>Across the USA and Canada</dd></div>
+          </dl>
+          <a class="arrow-link" href="about.html"><span class="arrow" aria-hidden="true"></span>More about who we are</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Open roles: dark band with filters, then the list ===== -->
+    <section id="roles" class="ju-roles-band dark">
+      <div class="grid">
+        <h2 class="ju-roles-title">4 open roles in 2 locations</h2>
         <div class="role-filters" role="group" aria-label="Filter roles">
+          <div class="filter-group">
+            <span class="filter-label" id="filter-city-label">Location</span>
+            <div class="filter-pills" role="group" aria-labelledby="filter-city-label">
+              <button class="pill" type="button" data-filter="city" data-value="all" aria-pressed="true">All locations</button>
+              <button class="pill" type="button" data-filter="city" data-value="bengaluru" aria-pressed="false">Bengaluru</button>
+              <button class="pill" type="button" data-filter="city" data-value="chennai" aria-pressed="false">Chennai</button>
+            </div>
+          </div>
           <div class="filter-group">
             <span class="filter-label" id="filter-team-label">Team</span>
             <div class="filter-pills" role="group" aria-labelledby="filter-team-label">
@@ -111,17 +116,13 @@
               <button class="pill" type="button" data-filter="team" data-value="tech-ai" aria-pressed="false">Technology &amp; AI</button>
             </div>
           </div>
-          <div class="filter-group">
-            <span class="filter-label" id="filter-city-label">City</span>
-            <div class="filter-pills" role="group" aria-labelledby="filter-city-label">
-              <button class="pill" type="button" data-filter="city" data-value="all" aria-pressed="true">All cities</button>
-              <button class="pill" type="button" data-filter="city" data-value="bengaluru" aria-pressed="false">Bengaluru</button>
-              <button class="pill" type="button" data-filter="city" data-value="chennai" aria-pressed="false">Chennai</button>
-            </div>
-          </div>
         </div>
+      </div>
+    </section>
 
-        <p class="roles-count" aria-live="polite"><span data-role-count>4 roles</span></p>
+    <section class="section paper ju-role-list" aria-label="Open roles">
+      <div class="wrap">
+        <p class="roles-count" aria-live="polite"><span data-role-count>4 roles</span> shown</p>
 
         <!-- data-city lists the cities each role is open in. [TO CONFIRM: city for each role]; both are set for now. -->
         <div class="role-list">
@@ -298,68 +299,75 @@
       </div>
     </section>
 
-    <!-- ===== Why join OGS (benefits not decided: placeholders) ===== -->
-    <section class="section why-join">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>Why join OGS</h2>
+    <!-- ===== Why join OGS: heading, then ruled rows (benefits not decided: placeholders) ===== -->
+    <section id="why" class="section paper-deep">
+      <div class="grid split-section">
+        <h2>Why join OGS</h2>
+        <div class="split-body">
           <p>Work on real finance and technology problems for growing businesses, with the structure and support to do it well.</p>
         </div>
-        <div class="why-grid">
-          <article class="why-card">
-            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
-            <h3>International clients</h3>
-            <p>Work directly on the books, reports and systems of SMBs across the USA and Canada.</p>
-          </article>
-          <article class="why-card">
-            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
-            <h3>Modern platforms</h3>
-            <p>Build skills in Business Central, Power BI, NetSuite, QuickBooks Online, Power Platform and Avalara.</p>
-          </article>
-          <article class="why-card">
-            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20H3z"/><path d="M9 20v-6h6v6"/></svg></span>
-            <h3>Hybrid working</h3>
-            <p>Full-time roles that combine time in our delivery centres with working from home.</p>
-          </article>
-          <article class="why-card">
-            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H4z"/><path d="M8 20h8M9 10h6"/></svg></span>
-            <h3>Clear ways of working</h3>
-            <p>Documented procedures, review checks and project managers who keep the work on track.</p>
-          </article>
-          <article class="why-card is-placeholder">
-            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5z"/><path d="M7 10.5V15c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></svg></span>
-            <h3><span class="ph">[PLACEHOLDER: benefit]</span></h3>
-            <p><span class="ph">[PLACEHOLDER: e.g. training and certification support]</span></p>
-          </article>
-          <article class="why-card is-placeholder">
-            <span class="why-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span>
-            <h3><span class="ph">[PLACEHOLDER: benefit]</span></h3>
-            <p><span class="ph">[PLACEHOLDER: e.g. health and wellbeing]</span></p>
-          </article>
-        </div>
+      </div>
+      <div class="promise-list">
+        <article class="grid promise">
+          <h3>International clients</h3>
+          <p>Work directly on the books, reports and systems of SMBs across the USA and Canada.</p>
+        </article>
+        <article class="grid promise">
+          <h3>Modern platforms</h3>
+          <p>Build skills in Business Central, Power BI, NetSuite, QuickBooks Online, Power Platform and Avalara.</p>
+        </article>
+        <article class="grid promise">
+          <h3>Hybrid working</h3>
+          <p>Full-time roles that combine time in our delivery centres with working from home.</p>
+        </article>
+        <article class="grid promise">
+          <h3>Clear ways of working</h3>
+          <p>Documented procedures, review checks and project managers who keep the work on track.</p>
+        </article>
+        <article class="grid promise">
+          <h3><span class="ph">[PLACEHOLDER: benefit]</span></h3>
+          <p><span class="ph">[PLACEHOLDER: e.g. training and certification support]</span></p>
+        </article>
+        <article class="grid promise">
+          <h3><span class="ph">[PLACEHOLDER: benefit]</span></h3>
+          <p><span class="ph">[PLACEHOLDER: e.g. health and wellbeing]</span></p>
+        </article>
       </div>
     </section>
 
-    <!-- ===== How we hire (generic) + recruitment fraud notice ===== -->
-    <section class="section hiring">
-      <div class="wrap hiring-grid">
-        <div class="hiring-copy">
-          <h2>How we hire</h2>
+    <!-- ===== How we hire (generic, no steps or timelines) + linked cards ===== -->
+    <section id="hiring" class="section paper">
+      <div class="grid split-section">
+        <h2>How we hire</h2>
+        <div class="split-body">
           <p>We keep hiring simple and fair. Our HR team reviews every application and contacts you if your experience matches an open role.</p>
-          <a class="text-link" href="hiring-faq.html">Read the hiring FAQ</a>
         </div>
-        <aside class="fraud-card" aria-labelledby="fraud-title">
-          <span class="fraud-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <h3 id="fraud-title">OGS never charges fees</h3>
-          <p>We never ask for money at any stage of hiring. Genuine emails from OGS come only from <span class="ph ph-on-dark">[PLACEHOLDER: official email domain]</span>.</p>
-          <a class="fraud-link" href="fraud-notice.html">Read our recruitment fraud notice</a>
-        </aside>
+      </div>
+      <div class="grid link-cards">
+        <a class="link-card" href="hiring-faq.html">
+          <span class="link-card-label">Hiring</span>
+          <span class="link-card-title">Hiring and FAQ</span>
+          <span class="link-card-text">Answers to common questions about applying to OGS.</span>
+          <span class="link-card-go" aria-hidden="true"></span>
+        </a>
+        <a class="link-card link-card-dark" href="fraud-notice.html">
+          <span class="link-card-label">Recruitment fraud</span>
+          <span class="link-card-title">OGS never charges fees</span>
+          <span class="link-card-text">We never ask for money at any stage of hiring. Genuine emails from OGS come only from <span class="ph ph-on-dark">[PLACEHOLDER: official email domain]</span>.</span>
+          <span class="link-card-go" aria-hidden="true"></span>
+        </a>
+        <a class="link-card" href="life-at-ogs.html">
+          <span class="link-card-label">Life at OGS</span>
+          <span class="link-card-title">Where and how we work</span>
+          <span class="link-card-text">See our delivery centres in Chennai and Bengaluru.</span>
+          <span class="link-card-go" aria-hidden="true"></span>
+        </a>
       </div>
     </section>
 
     <!-- ===== Application form =====
          NOT CONNECTED YET: needs a form backend that emails each application, with the resume attached, to HR's email address. -->
-    <section id="apply" class="section apply">
+    <section id="apply" class="section paper-deep apply">
       <div class="wrap apply-grid">
         <div class="apply-intro">
           <h2>Apply to OGS</h2>
@@ -480,15 +488,15 @@
       <div class="footer-col">
         <h2>Company</h2>
         <ul>
-          <li><a href="about.html">About OGS</a></li>
           <li><a href="what-we-do.html">What we do</a></li>
+          <li><a href="about.html">Who we are</a></li>
           <li><a href="life-at-ogs.html">Life at OGS</a></li>
         </ul>
       </div>
       <div class="footer-col">
-        <h2>Careers</h2>
+        <h2>Join us</h2>
         <ul>
-          <li><a href="careers.html">Careers</a></li>
+          <li><a href="join-us.html">Open roles</a></li>
           <li><a href="hiring-faq.html">Hiring and FAQ</a></li>
           <li><a href="fraud-notice.html">Recruitment fraud notice</a></li>
         </ul>
