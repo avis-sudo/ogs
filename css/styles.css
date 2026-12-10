@@ -870,3 +870,24 @@ a:hover > .arrow, a:hover .split-title .arrow { transform: rotate(-45deg); }
   .apply-grid { grid-template-columns: 0.8fr 1.2fr; gap: var(--s-6); }
   .apply-intro { position: sticky; top: 130px; }
 }
+
+/* ==========================================================================
+   Serif headlines (trial, 10 December 2026, at the user's request)
+   Newsreader (Google Fonts) for headings only; body, menu, buttons and
+   labels stay in Urbanist. Remove this block to go back to Urbanist only.
+   ========================================================================== */
+:root { --serif: "Newsreader", Georgia, "Times New Roman", serif; }
+h1, h2, h3,
+.split-title,
+.platform-list li,
+.footer-col h2 {
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+h2 { letter-spacing: -0.02em; line-height: 1.04; }
+.hero h1, .careers-hero h1, .closing-title { font-weight: 400; letter-spacing: -0.025em; line-height: 1.04; }
+.split-title, .role-title, .fraud-card h3, .service-head h3, .location-text h3 { letter-spacing: -0.015em; }
+.footer-col h2 { font-size: 1.375rem; }
+.platform-list li { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); }
