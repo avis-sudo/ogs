@@ -754,3 +754,26 @@ document.querySelectorAll('video[data-loop-end]').forEach(function (v) {
   if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(check);
   else v.addEventListener('timeupdate', function () { check(); });
 });
+
+// Home hero headline: split into words for the load rise and the travelling heartbeat
+(function () {
+  var h = document.querySelector('.hero-beat');
+  if (!h || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var i = 0;
+  (function split(node) {
+    Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+      if (n.nodeType === 3) {
+        var frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function (part) {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+          var s = document.createElement('span');
+          s.className = 'hw'; s.style.setProperty('--i', i++); s.textContent = part;
+          frag.appendChild(s);
+        });
+        n.parentNode.replaceChild(frag, n);
+      } else if (n.nodeType === 1) { split(n); }
+    });
+  })(h);
+  h.classList.add('is-split');
+})();
