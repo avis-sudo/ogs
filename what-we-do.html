@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What We Do | Accounting, ERP, Analytics and AI for SMBs | OGS</title>
+  <meta name="description" content="Accounting, payroll and tax, Power BI reporting, Business Central ERP, AI agents and business consulting, delivered as one connected service for SMBs in the USA and Canada.">
+  <meta name="robots" content="noindex, nofollow"><!-- Draft under review: keeps search engines from listing it. REMOVE AT LAUNCH. -->
+  <meta name="theme-color" content="#1D1848">
+  <link rel="icon" href="assets/ogs-logo-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-what">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!--
+    What we do page. Copy: copy/what-we-do-and-who-we-are.md (draft of 14 December 2026).
+    Hero from the Join us template; sections below (15 December 2026) adapt the user's mockup (OGS What we do page mockup.pdf) to the site style.
+    Items still to confirm are marked [TO CONFIRM]: month-end close day, Copilot.
+  -->
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/ogs-logo-stacked-white.svg" width="312" height="130" alt="Onward Global Solutions, home">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="what-we-do.html" aria-current="page">What we do</a></li>
+          <li><a href="about.html">Who we are</a></li>
+          <li><a href="join-us.html">Join us</a></li>
+          <li class="nav-contact"><a href="contact.html">Talk to us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero: large title, intro on the right (same as Join us) ===== -->
+    <section class="ju-hero">
+      <div class="grid ju-hero-grid wwd-hero-grid">
+        <p class="ju-intro intro-reveal">We bring <span class="nw"><span class="hl">accounting, payroll and tax</span>,</span> <span class="nw"><span class="hl">Power BI reporting</span>,</span> <span class="hl">Business Central ERP</span> and <span class="hl">business consulting</span> under <span class="nw"><span class="hl">one team</span>,</span> with <span class="hl">AI agents</span> that take repetitive work off your plate. For SMBs in the USA and Canada.</p>
+        <h1>What we do</h1>
+        <!-- Five service lines joined to one team: a line diagram in the site's thin-line style.
+             Lines draw in on load, then pulses flow from each service into the hub and back out to the others (script at the end of main.js, with a pause button). Each node links to its section. -->
+        <nav class="svc-map" aria-label="Our five service lines">
+          <svg class="svc-map-lines" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <circle class="svc-ring" cx="50" cy="50" r="36" pathLength="1"/>
+            <line class="svc-spoke s1" x1="50" y1="50" x2="50" y2="14" pathLength="1"/>
+            <line class="svc-spoke s2" x1="50" y1="50" x2="84.24" y2="38.88" pathLength="1"/>
+            <line class="svc-spoke s3" x1="50" y1="50" x2="71.16" y2="79.12" pathLength="1"/>
+            <line class="svc-spoke s4" x1="50" y1="50" x2="28.84" y2="79.12" pathLength="1"/>
+            <line class="svc-spoke s5" x1="50" y1="50" x2="15.76" y2="38.88" pathLength="1"/>
+            <circle class="svc-ripple" cx="50" cy="50" r="15"/>
+            <g class="svc-pulses"></g>
+          </svg>
+          <div class="svc-hub">
+            <span class="svc-hub-title">One connected team</span>
+            <span class="svc-hub-text">One Client Account Manager</span>
+          </div>
+          <ul>
+            <li class="svc-node n1 label-top" style="--x:50%;--y:14%"><a href="#financial-solutions"><span class="svc-node-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg></span><span class="svc-node-label">Financial solutions</span></a></li>
+            <li class="svc-node n2" style="--x:84.24%;--y:38.88%"><a href="#data-and-analytics"><span class="svc-node-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V6M17 17V9"/></svg></span><span class="svc-node-label">Data and analytics</span></a></li>
+            <li class="svc-node n3" style="--x:71.16%;--y:79.12%"><a href="#erp-implementation"><span class="svc-node-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></span><span class="svc-node-label">ERP implementation</span></a></li>
+            <li class="svc-node n4" style="--x:28.84%;--y:79.12%"><a href="#ai-and-automation"><span class="svc-node-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3.5V7M14 3.5V7M10 17v3.5M14 17v3.5M3.5 10H7M3.5 14H7M17 10h3.5M17 14h3.5"/></svg></span><span class="svc-node-label">AI and automation</span></a></li>
+            <li class="svc-node n5" style="--x:15.76%;--y:38.88%"><a href="#business-consulting"><span class="svc-node-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><span class="svc-node-label">Business consulting</span></a></li>
+          </ul>
+          <button class="reach-toggle svc-toggle" type="button" aria-pressed="false" hidden><span class="reach-toggle-icon" aria-hidden="true"></span><span class="sr-only">Pause the animation</span></button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ===== Platforms: the moving logo band from the Home page ===== -->
+    <section class="section paper platforms">
+      <!-- Logos in assets/platforms/ (usage terms to clear before launch: see CLAUDE.md). NetSuite has no logo file yet. -->
+      <div class="logo-strip" data-marquee>
+        <h2 class="logo-strip-title">Platforms we work in</h2>
+        <div class="logo-viewport">
+        <div class="logo-track">
+          <ul class="logo-set" aria-label="Platforms">
+            <li class="logo-item"><img src="assets/platforms/business-central.svg" width="96" height="96" alt="" loading="lazy"><span>Business Central</span></li>
+            <li class="logo-item"><img src="assets/platforms/power-bi.svg" width="48" height="48" alt="" loading="lazy"><span>Power BI</span></li>
+            <li class="logo-item logo-text"><span>NetSuite</span></li>
+            <li class="logo-item logo-wide"><img src="assets/platforms/quickbooks-online.svg" width="777" height="205" alt="QuickBooks Online" loading="lazy"></li>
+            <li class="logo-item"><img src="assets/platforms/power-platform.svg" width="96" height="96" alt="" loading="lazy"><span>Power Platform</span></li>
+            <li class="logo-item logo-wide"><img src="assets/platforms/avalara.svg" width="673" height="146" alt="Avalara" loading="lazy"></li>
+          </ul>
+          <ul class="logo-set" aria-hidden="true">
+            <li class="logo-item"><img src="assets/platforms/business-central.svg" width="96" height="96" alt="" loading="lazy"><span>Business Central</span></li>
+            <li class="logo-item"><img src="assets/platforms/power-bi.svg" width="48" height="48" alt="" loading="lazy"><span>Power BI</span></li>
+            <li class="logo-item logo-text"><span>NetSuite</span></li>
+            <li class="logo-item logo-wide"><img src="assets/platforms/quickbooks-online.svg" width="777" height="205" alt="" loading="lazy"></li>
+            <li class="logo-item"><img src="assets/platforms/power-platform.svg" width="96" height="96" alt="" loading="lazy"><span>Power Platform</span></li>
+            <li class="logo-item logo-wide"><img src="assets/platforms/avalara.svg" width="673" height="146" alt="" loading="lazy"></li>
+          </ul>
+        </div>
+        </div>
+        <button class="marquee-toggle" type="button" aria-pressed="false">
+          <span class="marquee-toggle-icon" aria-hidden="true"></span>
+          <span class="sr-only">Pause the moving logos</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== Financial solutions: text left, month-end panel right ===== -->
+    <section id="financial-solutions" class="section paper-deep wd-svc">
+      <div class="grid wd-svc-grid is-wide">
+        <div class="wd-svc-text">
+          <h2 class="wd-svc-name">Financial solutions</h2>
+          <p class="wd-svc-title">Accurate, audit-ready books, closed on a fixed calendar</p>
+          <p class="wd-svc-intro">We run the full accounting cycle for your business, from the first invoice to the year-end close, with every process documented and reviewed.</p>
+          <ul class="wd-keys">
+            <li>General ledger and reconciliations</li>
+            <li>Accounts payable and receivable</li>
+            <li>Multi-jurisdiction payroll</li>
+            <li>US sales and use tax</li>
+          </ul>
+          <div class="wd-platforms">
+            <p class="wd-platforms-label">Platforms</p>
+            <ul><li>QuickBooks Online</li><li>Business Central</li><li>NetSuite</li><li>Avalara</li></ul>
+          </div>
+          <details class="wd-more">
+            <summary>See everything included</summary>
+            <ul class="svc-list">
+              <li>General ledger accounting and balance sheet reconciliations</li>
+              <li>Month-end hard close by the 10th business day, and year-end close within 30 days <span class="ph">[TO CONFIRM: 10th or 5th business day]</span></li>
+              <li>Fixed assets, capital expenditure and continuity schedules</li>
+              <li>Accounts payable: invoice processing, three-way matching, aging reports and suggested payment runs</li>
+              <li>Accounts receivable: billing, cash application, collections and flash sales reporting</li>
+              <li>Bank and credit card entries, vendor reconciliations and query resolution</li>
+              <li>Bi-weekly and semi-monthly payroll across Canadian provinces and US states, with year-end T4 reconciliations and government filings and remittances</li>
+              <li>Statutory reconciliations and CRA filings</li>
+              <li>Coordination with your external accountants</li>
+            </ul>
+            <h3 class="wd-more-sub">US sales and use tax compliance, powered by Avalara</h3>
+            <dl class="svc-terms">
+              <div><dt>Nexus monitoring</dt><dd>Your sales by state are tracked against economic nexus thresholds, with alerts before exposure occurs.</dd></div>
+              <div><dt>State registration</dt><dd>End-to-end registration with each state's Department of Revenue.</dd></div>
+              <div><dt>Tax calculation</dt><dd>Jurisdiction-level rates applied on every sales invoice, including exemption certificates and use tax.</dd></div>
+              <div><dt>Filing and remittance</dt><dd>Monthly, quarterly and annual returns, with remittance reconciliation.</dd></div>
+              <div><dt>Notices and audits</dt><dd>Notice responses, penalty abatement, voluntary disclosures and audit defense.</dd></div>
+            </dl>
+          </details>
+        </div>
+
+        <div class="wd-svc-visual">
+          <!-- Month-end schedule (15 December 2026, from the user's image). Each row is a label and a 10-column track, one column per business day. -->
+          <figure class="wd-close">
+            <div class="wd-close-head">
+              <h3>Books closed by business day 10</h3>
+              <p class="ph ph-on-dark">[TO CONFIRM: 10th or 5th business day]</p>
+            </div>
+            <div class="wd-gantt">
+              <div class="wd-gantt-row wd-gantt-days" aria-hidden="true">
+                <span class="wd-gantt-label">Business day</span>
+                <span class="wd-track"><span>D1</span><span>D2</span><span>D3</span><span>D4</span><span>D5</span><span>D6</span><span>D7</span><span>D8</span><span>D9</span><span class="is-close">D10</span></span>
+              </div>
+              <ol class="wd-gantt-rows">
+                <li class="wd-gantt-row">
+                  <span class="wd-gantt-label">General ledger and reconciliations<span class="sr-only">: business days 1 to 4</span></span>
+                  <span class="wd-track" aria-hidden="true"><span class="wd-bar" style="grid-column: 1 / 5">D1–D4</span></span>
+                </li>
+                <li class="wd-gantt-row">
+                  <span class="wd-gantt-label">Accounts payable and receivable<span class="sr-only">: business days 2 to 5</span></span>
+                  <span class="wd-track" aria-hidden="true"><span class="wd-bar" style="grid-column: 2 / 6">D2–D5</span></span>
+                </li>
+                <li class="wd-gantt-row">
+                  <span class="wd-gantt-label">Multi-jurisdiction payroll<span class="sr-only">: business days 4 to 6</span></span>
+                  <span class="wd-track" aria-hidden="true"><span class="wd-bar" style="grid-column: 4 / 7">D4–D6</span></span>
+                </li>
+                <li class="wd-gantt-row">
+                  <span class="wd-gantt-label">US sales and use tax<span class="sr-only">: business days 5 to 7</span></span>
+                  <span class="wd-track" aria-hidden="true"><span class="wd-bar" style="grid-column: 5 / 8">D5–D7</span></span>
+                </li>
+                <li class="wd-gantt-row">
+                  <span class="wd-gantt-label">Review and reporting<span class="sr-only">: business days 8 to 10, books closed on day 10</span></span>
+                  <span class="wd-track" aria-hidden="true"><span class="wd-bar is-close" style="grid-column: 8 / 11"><span class="wd-bar-long">Day 10, closed</span><span class="wd-bar-short">Closed</span></span></span>
+                </li>
+              </ol>
+            </div>
+            <dl class="wd-stats">
+              <div><dt>10th</dt><dd>business day month-end close</dd></div>
+            </dl>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Data and analytics: report-style visual left, text right ===== -->
+    <section id="data-and-analytics" class="section paper wd-svc">
+      <div class="grid wd-svc-grid is-flipped is-wide">
+        <div class="wd-svc-text">
+          <h2 class="wd-svc-name">Data and analytics</h2>
+          <p class="wd-svc-title">Numbers your leadership team can act on</p>
+          <p class="wd-svc-intro">We turn your accounting and operational data into reporting that shows where the business stands and where it's heading.</p>
+          <ul class="wd-keys">
+            <li>Power BI dashboards and KPIs</li>
+            <li>Management packs with commentary</li>
+            <li>Budgeting and forecasting</li>
+            <li>Pricing and costing analysis</li>
+          </ul>
+          <div class="wd-platforms">
+            <p class="wd-platforms-label">Platforms</p>
+            <ul><li>Power BI</li><li>Microsoft Excel</li><li>Business Central</li></ul>
+          </div>
+          <details class="wd-more">
+            <summary>See everything included</summary>
+            <ul class="svc-list">
+              <li>Power BI dashboards and KPI reporting, deployed on desktop or in the cloud</li>
+              <li>Leading indicators, KRAs and KPI frameworks designed with you</li>
+              <li>Management packs (balance sheet, P&amp;L and cash flow) with variance analysis and written commentary</li>
+              <li>Business-unit performance reports</li>
+              <li>Budgeting, forecasting and capital budgeting</li>
+              <li>Product and service pricing analysis</li>
+              <li>Costing analysis, including labour models and supply chains</li>
+              <li>Training so your own team can use and maintain its reports</li>
+            </ul>
+          </details>
+        </div>
+
+        <!-- Report-style visual (15 December 2026): a management report drawn in code, in the manner of a Power BI report page. Made-up sample data, labelled as such; not client work and not a copy of Power BI's interface. [PLACEHOLDER: can be replaced with a real, anonymised Power BI screenshot] -->
+        <figure class="wd-svc-visual wd-report" role="img" aria-label="Illustrative example of a monthly management report: revenue against budget by month, gross margin by month and operating expenses by category. Sample data only.">
+          <div class="wd-report-inner" aria-hidden="true">
+            <div class="wd-report-bar">
+              <span class="wd-report-name">Monthly management report</span>
+              <span class="wd-report-tag">Sample data</span>
+            </div>
+            <div class="wd-report-filters">
+              <span>Entity <b>All entities</b></span>
+              <span>Period <b>Jan to Jun 2026</b></span>
+              <span>Currency <b>USD</b></span>
+            </div>
+            <div class="wd-report-kpis">
+              <div><span>Revenue YTD</span><b>$4.82M</b><em class="is-up">+3.5% vs budget</em></div>
+              <div><span>Gross margin</span><b>37.9%</b><em class="is-up">+1.2 pts vs last year</em></div>
+              <div><span>Operating expenses</span><b>$1.21M</b><em class="is-up">2.3% under budget</em></div>
+              <div><span>Cash on hand</span><b>$860K</b><em>41 days of expenses</em></div>
+            </div>
+            <div class="wd-report-tile wd-report-cols">
+              <div class="wd-report-tile-head">
+                <span class="wd-report-title">Revenue vs budget by month ($K)</span>
+                <span class="wd-report-legend"><i class="k-actual"></i>Actual <i class="k-budget"></i>Budget</span>
+              </div>
+              <div class="wd-cols">
+                <div class="wd-cols-axis"><span>900</span><span>600</span><span>300</span><span>0</span></div>
+                <div class="wd-cols-plot">
+                  <div><span class="a" style="--h:82.4%"></span><span class="b" style="--h:80%"></span><small>Jan</small></div>
+                  <div><span class="a" style="--h:85.3%"></span><span class="b" style="--h:83.3%"></span><small>Feb</small></div>
+                  <div><span class="a" style="--h:90.6%"></span><span class="b" style="--h:86.7%"></span><small>Mar</small></div>
+                  <div><span class="a" style="--h:88.7%"></span><span class="b" style="--h:87.8%"></span><small>Apr</small></div>
+                  <div><span class="a" style="--h:93.6%"></span><span class="b" style="--h:88.9%"></span><small>May</small></div>
+                  <div><span class="a is-last" style="--h:95.1%"></span><span class="b" style="--h:91.1%"></span><small>Jun</small></div>
+                </div>
+              </div>
+            </div>
+            <div class="wd-report-pair">
+              <div class="wd-report-tile">
+                <div class="wd-report-tile-head"><span class="wd-report-title">Gross margin %</span></div>
+                <div class="wd-trend">
+                  <div class="wd-cols-axis"><span>40</span><span>38</span><span>36</span></div>
+                  <div class="wd-trend-plot">
+                    <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                      <polygon points="0,100 0,80 20,65 40,52.5 60,60 80,35 100,27.5 100,100" fill="rgba(241,90,34,0.10)"/>
+                      <polyline points="0,80 20,65 40,52.5 60,60 80,35 100,27.5" fill="none" stroke="#F15A22" stroke-width="2" vector-effect="non-scaling-stroke"/>
+                    </svg>
+                    <div class="wd-trend-x"><small>Jan</small><small>Feb</small><small>Mar</small><small>Apr</small><small>May</small><small>Jun</small></div>
+                  </div>
+                </div>
+              </div>
+              <div class="wd-report-tile">
+                <div class="wd-report-tile-head"><span class="wd-report-title">Operating expenses by category</span></div>
+                <ul class="wd-hbars">
+                  <li><span>Payroll</span><i style="--w:100%"></i><b>52%</b></li>
+                  <li><span>Rent and facilities</span><i style="--w:26.9%"></i><b>14%</b></li>
+                  <li><span>Software</span><i style="--w:21.2%"></i><b>11%</b></li>
+                  <li><span>Marketing</span><i style="--w:17.3%"></i><b>9%</b></li>
+                  <li><span>Other</span><i style="--w:26.9%"></i><b>14%</b></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <figcaption class="wd-report-note">Illustrative report with sample data.</figcaption>
+        </figure>
+    </section>
+
+    <!-- ===== ERP implementation: text left, Business Central flowchart right ===== -->
+    <section id="erp-implementation" class="section paper-deep wd-svc">
+      <div class="grid wd-svc-grid is-wide">
+        <div class="wd-svc-text">
+          <h2 class="wd-svc-name">ERP implementation</h2>
+          <p class="wd-svc-title">Business Central, set up for how you actually operate</p>
+          <p class="wd-svc-intro">We implement and support Microsoft Dynamics 365 Business Central, with particular depth in manufacturing and project-based businesses.</p>
+          <ul class="wd-keys">
+            <li>Module configuration</li>
+            <li>Data migration</li>
+            <li>Go-live support and review</li>
+            <li>Training for your team</li>
+          </ul>
+          <details class="wd-more">
+            <summary>See everything included</summary>
+            <ul class="svc-list">
+              <li>Core and advanced module configuration</li>
+              <li>Manufacturing and project modules, including multi-level bills of materials and production order tracking across complex assemblies</li>
+              <li>Data migration from legacy systems</li>
+              <li>User acceptance testing, go-live support and post-implementation review</li>
+              <li>Functional extensions through our solution partners: Continia, Avalara and Insight Works</li>
+              <li>Workflow customisation of pages and forms</li>
+              <li>End-user training for new team members</li>
+              <li>Supported implementations on NetSuite and legacy SQL-based systems</li>
+            </ul>
+          </details>
+        </div>
+
+        <!-- Business Central flowchart (15 December 2026, replaces the 3x3 module grid). Five fixed-height rows; the SVG lines behind use the same row heights (viewBox height 296 = 72 + 36 + 80 + 36 + 72) and column centres at 1/6, 1/2 and 5/6. -->
+        <figure class="wd-svc-visual wd-erp">
+          <p class="wd-erp-title">One system for your whole business</p>
+          <div class="wd-erp-chart">
+            <svg class="wd-erp-lines" viewBox="0 0 100 296" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M16.667 36 V90 H83.333 V36 M50 36 V148 M16.667 260 V206 H83.333 V260 M50 148 V260" />
+              <path class="is-link" d="M16.667 148 H83.333" />
+            </svg>
+            <ul class="wd-erp-nodes" aria-label="Business Central at the centre of your operations, connected to Power BI and Copilot">
+              <li class="r1"><span class="wd-erp-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg>Finance</span></li>
+              <li class="r1"><span class="wd-erp-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Sales</span></li>
+              <li class="r1"><span class="wd-erp-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 4h2.5l2.4 11h10.1L20 8H6.4"/><circle cx="9" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg>Purchasing</span></li>
+              <li class="r3"><span class="wd-erp-node is-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M10 20V5M15 20v-9M20 20V8"/></svg>Power BI<small>Reporting</small></span></li>
+              <li class="r3"><span class="wd-erp-node is-core"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7"/><rect x="13.5" y="3.5" width="7" height="7"/><rect x="3.5" y="13.5" width="7" height="7"/><rect x="13.5" y="13.5" width="7" height="7"/></svg>Business Central<small>Your ERP</small></span></li>
+              <li class="r3"><span class="wd-erp-node is-link"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5.5 5.5 2-5.5 2L12 18l-2-5.5-5.5-2 5.5-2z"/><path d="M19 16v4M17 18h4"/></svg>Copilot<small>AI assistance</small></span></li>
+              <li class="r5"><span class="wd-erp-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5L12 3l9 4.5-9 4.5z"/><path d="M3 7.5v9L12 21l9-4.5v-9M12 12v9"/></svg>Inventory</span></li>
+              <li class="r5"><span class="wd-erp-node"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><path d="M9 4v16M15 4v16M5.5 8h1.5M11.5 8h1.5M11.5 12h1.5M17.5 8h1.5"/></svg>Projects</span></li>
+              <li class="r5"><span class="wd-erp-node"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V10l5 3v-3l5 3v-3l5 3V4h3v16z"/></svg>Manufacturing</span></li>
+            </ul>
+          </div>
+          <p class="wd-erp-key" aria-hidden="true"><span><i></i>Runs in Business Central</span><span><i class="is-link"></i>Connects to Business Central</span></p>
+          <figcaption>Built for manufacturers with cross-border production, project-based organisations, and companies with multi-stage, multi-location supply chains.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== AI and automation: navy, with four AI agent cards ===== -->
+    <section id="ai-and-automation" class="section dark wd-ai">
+      <div class="grid">
+        <div class="wd-ai-head">
+          <h2 class="wd-svc-name">AI and automation</h2>
+          <p class="wd-svc-title">Governed AI agents that take on the repetitive work</p>
+          <p class="wd-svc-intro">We put Copilot and AI agents to work inside your ERP, always within defined permissions, so routine tasks run faster while your people keep control of approvals. <span class="ph ph-on-dark">[TO CONFIRM: OGS delivers Copilot today]</span></p>
+        </div>
+      </div>
+      <div class="grid">
+        <!-- Four AI agents (15 December 2026, replaces the four-step Payables flow): name, one line and what goes in and comes out. Rounded cards here at the user's request. -->
+        <h3 class="wd-flow-title">AI agents we put to work</h3>
+        <ul class="wd-agents">
+          <li class="wd-agent">
+            <span class="wd-agent-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
+            <span class="wd-agent-type">Ready-made in Business Central</span>
+            <h4>Sales Order Agent</h4>
+            <p>Reads customer requests from a shared inbox and prepares the quote or sales order.</p>
+            <span class="wd-agent-flow">Inbox <svg class="wd-agent-arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h13M10 1l4 4-4 4"/></svg><span class="sr-only">to</span> Sales document</span>
+          </li>
+          <li class="wd-agent">
+            <span class="wd-agent-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
+            <span class="wd-agent-type">Ready-made in Business Central</span>
+            <h4>Payables Agent</h4>
+            <p>Reads PDF vendor invoices and creates a draft purchase invoice for your review.</p>
+            <span class="wd-agent-flow">Invoice <svg class="wd-agent-arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h13M10 1l4 4-4 4"/></svg><span class="sr-only">to</span> Review-ready draft</span>
+          </li>
+          <li class="wd-agent">
+            <span class="wd-agent-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></span>
+            <span class="wd-agent-type">Custom, built in Copilot Studio</span>
+            <h4>Production order agent</h4>
+            <p>Checks readiness, releases eligible production orders and flags exceptions.</p>
+            <span class="wd-agent-flow">Event <svg class="wd-agent-arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h13M10 1l4 4-4 4"/></svg><span class="sr-only">to</span> Governed ERP action</span>
+          </li>
+          <li class="wd-agent">
+            <span class="wd-agent-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9.5L4 20z"/><path d="M8.5 9.5h7M8.5 12.5h4.5"/></svg></span>
+            <span class="wd-agent-type">Custom, built in Copilot Studio</span>
+            <h4>Leadership AI agent</h4>
+            <p>Answers leadership questions in plain language, using data from across your systems.</p>
+            <span class="wd-agent-flow">Question <svg class="wd-agent-arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M1 5h13M10 1l4 4-4 4"/></svg><span class="sr-only">to</span> Cross-platform insight</span>
+          </li>
+        </ul>
+        <p class="wd-agents-note">Agents act within assigned permissions. People keep control of approvals and irreversible steps.</p>
+      </div>
+      <div class="grid">
+        <div class="wd-ai-foot">
+          <ul class="wd-tags">
+            <li>Copilot in Business Central</li><li>Sales Order Agent</li><li>Payables Agent</li><li>Custom Copilot Studio agents</li><li>Document intelligence</li><li>Demand forecasting</li><li>CEO and CFO chatbot</li><li>Power Platform apps and portals</li><li>AI governance with Azure OpenAI</li>
+          </ul>
+          <p class="wd-approach"><strong>Our approach:</strong> we start with the automations that pay for themselves within one quarter.</p>
+          <div class="wd-platforms">
+            <p class="wd-platforms-label">Platforms</p>
+            <ul><li>Business Central</li><li>Copilot Studio</li><li>Power Platform</li><li>Azure OpenAI</li></ul>
+          </div>
+          <details class="wd-more">
+            <summary>See what each one does</summary>
+            <dl class="svc-terms">
+              <div><dt>Copilot in Business Central</dt><dd>Drafts purchase orders, reconciles bank lines and summarises variances in plain language.</dd></div>
+              <div><dt>Sales Order Agent</dt><dd>Reads customer requests from a shared inbox, checks item availability and prepares a quote or sales order.</dd></div>
+              <div><dt>Payables Agent</dt><dd>Extracts vendor invoice details, matches vendors, suggests coding and creates a draft purchase invoice for your review. It never posts automatically.</dd></div>
+              <div><dt>Custom agents built with Copilot Studio</dt><dd>They work inside assigned security roles and use human approvals for high-impact actions, such as validating and releasing production orders.</dd></div>
+              <div><dt>Document intelligence</dt><dd>Vendor invoices and packing slips read and matched for posting.</dd></div>
+              <div><dt>Demand forecasting</dt><dd>Seasonal, SKU-level forecasts that learn from your own trading history.</dd></div>
+              <div><dt>CEO and CFO chatbot</dt><dd>Our in-house tool for on-demand insight into finance and operations.</dd></div>
+              <div><dt>Power Platform apps and portals</dt><dd>Built around how your teams work.</dd></div>
+              <div><dt>AI governance</dt><dd>Azure OpenAI in your own environment, with data residency, audit trails and role-based access.</dd></div>
+            </dl>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Business consulting: text left, six tiles right ===== -->
+    <section id="business-consulting" class="section paper wd-svc">
+      <div class="grid wd-svc-grid is-wide">
+        <div class="wd-svc-text">
+          <h2 class="wd-svc-name">Business consulting</h2>
+          <p class="wd-svc-title">Strategic support for the decisions that shape growth</p>
+          <p class="wd-svc-intro">Our consultants work with business owners and leadership teams on planning, risk and growth.</p>
+        </div>
+        <!-- Six consulting services as an icon list on hairlines, no boxes (15 December 2026, replaces the six white tiles) -->
+        <ul class="wd-svc-visual wd-consult">
+          <li>
+            <span class="wd-consult-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M5 16l4-4 3 3 6-7"/><path d="M14.5 8H18v3.5"/></svg></span>
+            <h3>Fractional CFO advisory</h3>
+            <p>Strategic pricing, capital forecasting and business reviews</p>
+          </li>
+          <li>
+            <span class="wd-consult-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
+            <h3>Strategic and operations management</h3>
+          </li>
+          <li>
+            <span class="wd-consult-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8-7.5 9.5-4.3-1.5-7.5-5-7.5-9.5V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3>Financial and risk management strategy</h3>
+          </li>
+          <li>
+            <span class="wd-consult-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="13" r="7.5"/><circle cx="11" cy="13" r="3.5"/><path d="M11 13l8-8M16 5h3v3"/></svg></span>
+            <h3>Objectives and Key Results (OKR) frameworks</h3>
+          </li>
+          <li>
+            <span class="wd-consult-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20v-5M10 20v-8M15 20v-11M20 20V5"/></svg></span>
+            <h3>Sales planning and growth enablement</h3>
+          </li>
+          <li>
+            <span class="wd-consult-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17.5" cy="15" r="3"/><path d="M17.5 13.8v2.4"/></svg></span>
+            <h3>Compensation, commission and capacity planning</h3>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Industries we know and How we start, side by side in one section (combined 15 December 2026 at the user's request to save space; Logistics added the same day) ===== -->
+    <section id="industries" class="section paper-deep wd-combo">
+      <div class="grid wd-combo-grid">
+        <div class="wd-combo-inds">
+          <h2 class="wd-combo-title">Industries we know</h2>
+          <ul class="wd-inds">
+        <li>
+          <span class="wd-ind-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 28V14l7 4.5V14l7 4.5V9h4l1 19"/><path d="M3 28h26"/><path d="M22 28V5h4v23"/><path d="M8 23h2M14 23h2"/></svg></span>
+          <h3>Manufacturing</h3>
+          <p>Cross-border production, multi-level bills of materials and production order tracking.</p>
+        </li>
+        <li>
+          <span class="wd-ind-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 8h16v15H3z"/><path d="M19 13h5.5l4.5 5v5h-10"/><circle cx="8.5" cy="24" r="2.5"/><circle cx="23.5" cy="24" r="2.5"/></svg></span>
+          <h3>Logistics</h3>
+          <p>Multi-stage, multi-location supply chains, with inventory and purchasing in one system.</p>
+        </li>
+        <li>
+          <span class="wd-ind-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="5" width="24" height="22" rx="1"/><path d="M4 11h24"/><path d="M8 16h9M12 20h10M10 24h6"/></svg></span>
+          <h3>Project-based businesses</h3>
+          <p>Project accounting, with the project modules in Business Central.</p>
+        </li>
+        <li>
+          <span class="wd-ind-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="10" width="24" height="17" rx="1"/><path d="M12 10V6.5A1.5 1.5 0 0 1 13.5 5h5A1.5 1.5 0 0 1 20 6.5V10"/><path d="M4 17h24"/><path d="M14 17v2.5h4V17"/></svg></span>
+          <h3>Services businesses</h3>
+          <p>Accounting, payroll and management reporting.</p>
+        </li>
+          </ul>
+        </div>
+        <!-- Connector between the two columns: draws down, then the arrow points to How we start (wide screens only) -->
+        <div class="wd-combo-link" aria-hidden="true"><span class="wd-combo-line"></span><span class="wd-combo-arrow"><svg viewBox="0 0 16 10"><path d="M1 5h13M10 1l4 4-4 4"/></svg></span></div>
+        <div class="wd-combo-start">
+          <h2 class="wd-combo-title">How we start</h2>
+          <p class="wd-combo-lead">Whatever your industry, we start the same way.</p>
+          <ol class="wd-start">
+            <li><h3>We reply within 24 hours</h3><p>A member of our team contacts you to arrange a conversation.</p></li>
+            <li><h3>We learn how you run</h3><p>Your systems, month-end and reporting: your needs first.</p></li>
+            <li><h3>We recommend the setup</h3><p>The services that fit, and the right way to work together.</p></li>
+            <li><h3>We manage your onboarding</h3><p>Structured onboarding and a dedicated Client Account Manager.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Closing band ===== -->
+    <section class="section dark closing wd-closing">
+      <div class="grid">
+        <h2 class="closing-title"><span>Bring your finance,</span> <span>data and systems together</span></h2>
+        <div class="closing-side">
+          <p>Tell us where your business is today, and we'll show you how our service lines fit together around it.</p>
+          <a class="btn btn-orange" href="contact.html">Talk to us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="grid footer-cols">
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="what-we-do.html">What we do</a></li>
+          <li><a href="about.html">Who we are</a></li>
+          <li><a href="life-at-ogs.html">Life at OGS</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Join us</h2>
+        <ul>
+          <li><a href="join-us.html">Open roles</a></li>
+          <li><a href="hiring-faq.html">Hiring and FAQ</a></li>
+          <li><a href="fraud-notice.html">Recruitment fraud notice</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-details">
+        <h2>Company details</h2>
+        <p class="ph ph-on-dark">[PLACEHOLDER: registered company name]</p>
+        <p class="ph ph-on-dark">[PLACEHOLDER: HR email]</p>
+        <p class="ph ph-on-dark">[PLACEHOLDER: general email]</p>
+      </div>
+    </div>
+    <div class="grid footer-base">
+      <p>&copy; <span data-year>2026</span> Onward Global Solutions</p>
+      <a class="footer-logo" href="index.html">
+        <img src="assets/ogs-logo-horizontal-white.svg" width="353" height="42" alt="Onward Global Solutions, home">
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

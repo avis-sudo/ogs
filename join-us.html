@@ -40,6 +40,7 @@
           <li><a href="what-we-do.html">What we do</a></li>
           <li><a href="about.html">Who we are</a></li>
           <li><a href="join-us.html" aria-current="page">Join us</a></li>
+          <li class="nav-contact"><a href="contact.html">Talk to us</a></li>
         </ul>
       </nav>
     </div>
@@ -47,23 +48,46 @@
 
   <main id="main">
 
-    <!-- ===== Hero: breadcrumb, large title, intro on the right ===== -->
+    <!-- ===== Hero: large title, intro on the right ===== -->
     <section class="ju-hero">
       <div class="grid ju-hero-grid">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <ol>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="join-us.html" aria-current="page">Join us</a></li>
-          </ol>
-        </nav>
         <p class="ju-intro">We deliver accounting, Power BI analytics, Business Central ERP and AI-led automation for SMBs across the USA and Canada, from our Global Delivery Centres in Chennai and Bengaluru. If you want to build a career in finance, data, ERP or AI, we would like to hear from you.</p>
         <h1>Join us</h1>
       </div>
     </section>
 
-    <!-- ===== Photo with the chapters panel ===== -->
+    <!-- ===== GDC slideshow with the chapters panel ===== -->
     <section class="ju-photo">
-      <img src="assets/images/service-financial.jpg" width="1200" height="675" alt="Two accountants at a desk reviewing a spreadsheet and charts on a pair of monitors">
+      <!-- Our two Global Delivery Centres in a slow cross-fading slideshow (16 December 2026): each photo drifts in gently,
+           with the centre's name, a progress line per photo (click to jump) and a pause button. Script at the end of main.js. -->
+      <div class="gdc-show" role="region" aria-roledescription="carousel" aria-label="Our Global Delivery Centres">
+        <figure class="gdc-slide is-active" data-place="GDC Chennai" data-note="The building">
+          <img src="assets/images/gdc-chennai-building.jpg" width="1791" height="1080" alt="The glass-fronted building that houses GDC Chennai">
+        </figure>
+        <figure class="gdc-slide" data-place="GDC Chennai" data-note="The open-plan floor">
+          <img src="assets/images/gdc-chennai-workspace.webp" width="1920" height="1279" alt="The open-plan floor at GDC Chennai, with rows of desks and planters under linear lights">
+        </figure>
+        <figure class="gdc-slide" data-place="GDC Bangalore" data-note="The building">
+          <img src="assets/images/gdc-bangalore-building.jpg" width="1500" height="1140" alt="The building that houses GDC Bangalore, a glass-fronted office block, at dusk">
+        </figure>
+        <figure class="gdc-slide" data-place="GDC Bangalore" data-note="The lounge">
+          <img src="assets/images/gdc-bangalore-lounge.jpg" width="1200" height="756" alt="An open lounge at GDC Bangalore with colourful sofas where colleagues work on laptops and tablets">
+        </figure>
+        <figure class="gdc-slide" data-place="GDC Bangalore" data-note="The breakout area">
+          <img src="assets/images/gdc-bangalore-workspace.jpg" width="1440" height="960" alt="A breakout area at GDC Bangalore beside glass-walled workspaces">
+        </figure>
+        <div class="gdc-show-ui">
+          <p class="gdc-show-caption" aria-live="polite"><span class="gdc-show-place">GDC Chennai</span><span class="gdc-show-note">The building</span></p>
+          <div class="gdc-show-bars" role="group" aria-label="Choose a photo">
+            <button type="button" class="is-active" aria-label="GDC Chennai, the building"><span></span></button>
+            <button type="button" aria-label="GDC Chennai, the open-plan floor"><span></span></button>
+            <button type="button" aria-label="GDC Bangalore, the building"><span></span></button>
+            <button type="button" aria-label="GDC Bangalore, the lounge"><span></span></button>
+            <button type="button" aria-label="GDC Bangalore, the breakout area"><span></span></button>
+          </div>
+          <button type="button" class="gdc-show-toggle" aria-label="Pause slideshow" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M5 3v10M11 3v10"/><path class="i-play" d="M5 3l8 5-8 5z"/></svg></button>
+        </div>
+      </div>
       <nav class="chapters" aria-labelledby="chapters-title">
         <h2 id="chapters-title" class="sr-only">Chapters</h2>
         <ul>
@@ -371,7 +395,7 @@
       <div class="wrap apply-grid">
         <div class="apply-intro">
           <h2>Apply to OGS</h2>
-          <p>Choose a role, tell us a little about yourself and attach your resume. Don't see the right role? Pick "General application" to send your resume to our HR team.</p>
+          <p>Choose a team and position, tell us a little about yourself and attach your resume. Don't see the right role? Pick "General application" to send your resume to our HR team.</p>
           <ul class="apply-points">
             <li>Apply for a listed role or send a general application</li>
             <li>Your application goes straight to our HR team</li>
@@ -400,21 +424,6 @@
               <p class="field-error" id="f-phone-err"></p>
             </div>
             <div class="field">
-              <label for="f-role">Role <span class="req" aria-hidden="true">*</span></label>
-              <select id="f-role" name="role" required>
-                <option value="">Choose a role</option>
-                <option>Account Executive</option>
-                <option>Business Central Specialist</option>
-                <option>Power BI Developer</option>
-                <option>Client Account Manager</option>
-                <option>General application</option>
-              </select>
-              <p class="field-error" id="f-role-err"></p>
-            </div>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
               <label for="f-city">Preferred city</label>
               <select id="f-city" name="city">
                 <option>Either city</option>
@@ -422,6 +431,37 @@
                 <option>Chennai</option>
               </select>
             </div>
+          </div>
+
+          <!-- Team narrows the position list (main.js). Keep both lists in step with the open roles above. -->
+          <div class="field-row">
+            <div class="field">
+              <label for="f-team">Team you'd like to join <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-team" name="team" required>
+                <option value="">Choose a team</option>
+                <option value="accounting">Accounting</option>
+                <option value="systems">Finance Systems &amp; Reporting</option>
+                <option value="client">Client Account Management</option>
+                <option value="tech-ai">Technology &amp; AI</option>
+                <option value="any">Not sure yet</option>
+              </select>
+              <p class="field-error" id="f-team-err"></p>
+            </div>
+            <div class="field">
+              <label for="f-role">Position you're applying for <span class="req" aria-hidden="true">*</span></label>
+              <select id="f-role" name="role" required>
+                <option value="">Choose a position</option>
+                <option data-team="accounting">Account Executive</option>
+                <option data-team="systems">Business Central Specialist</option>
+                <option data-team="systems">Power BI Developer</option>
+                <option data-team="client">Client Account Manager</option>
+                <option data-team="any">General application</option>
+              </select>
+              <p class="field-error" id="f-role-err"></p>
+            </div>
+          </div>
+
+          <div class="field-row">
             <div class="field">
               <label for="f-exp">Years of experience</label>
               <select id="f-exp" name="experience">
@@ -432,12 +472,11 @@
                 <option>More than 10 years</option>
               </select>
             </div>
-          </div>
-
-          <div class="field">
-            <label for="f-linkedin">LinkedIn profile <span class="optional">(optional)</span></label>
-            <input id="f-linkedin" name="linkedin" type="url" inputmode="url" placeholder="https://www.linkedin.com/in/your-name">
-            <p class="field-error" id="f-linkedin-err"></p>
+            <div class="field">
+              <label for="f-linkedin">LinkedIn profile <span class="optional">(optional)</span></label>
+              <input id="f-linkedin" name="linkedin" type="url" inputmode="url" placeholder="https://www.linkedin.com/in/your-name">
+              <p class="field-error" id="f-linkedin-err"></p>
+            </div>
           </div>
 
           <div class="field">
@@ -467,18 +506,6 @@
             <p class="form-status" role="status" aria-live="polite"></p>
           </div>
         </form>
-      </div>
-    </section>
-
-    <!-- ===== Closing statement ===== -->
-    <section class="section dark closing">
-      <div class="grid">
-        <h2 class="closing-title"><span>Grow with OGS.</span></h2>
-        <div class="closing-side">
-          <p>Find out more about our teams, our delivery centres and what it's like to work here.</p>
-          <a class="arrow-link" href="life-at-ogs.html"><span class="arrow" aria-hidden="true"></span>Life at OGS</a>
-          <a class="arrow-link" href="hiring-faq.html"><span class="arrow" aria-hidden="true"></span>Hiring and FAQ</a>
-        </div>
       </div>
     </section>
   </main>

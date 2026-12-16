@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact OGS | Talk to Our Finance and Technology Team</title>
+  <meta name="description" content="Talk to OGS about accounting, payroll and tax, Power BI reporting, Business Central ERP and AI agents for your business in the USA or Canada.">
+  <meta name="robots" content="noindex, nofollow"><!-- Draft under review: keeps search engines from listing it. REMOVE AT LAUNCH. -->
+  <meta name="theme-color" content="#1D1848">
+  <link rel="icon" href="assets/ogs-logo-icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!--
+    Contact page. Copy: copy/contact-page.md (draft of 15 December 2026).
+    Layout after the user's reference: enquiry form on the left, "What happens next" panel on the right.
+    The form validates in the browser but is NOT CONNECTED: it needs a form backend that emails each enquiry to the right inbox.
+    Addresses and the general email are placeholders.
+  -->
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/ogs-logo-stacked-white.svg" width="312" height="130" alt="Onward Global Solutions, home">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="what-we-do.html">What we do</a></li>
+          <li><a href="about.html">Who we are</a></li>
+          <li><a href="join-us.html">Join us</a></li>
+          <li class="nav-contact"><a href="contact.html" aria-current="page">Talk to us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Enquiry form (left) and "What happens next" panel (right) ===== -->
+    <section class="section paper contact">
+      <div class="grid contact-grid">
+        <div class="contact-main">
+          <h1 class="contact-title">Let's talk about your finance and systems</h1>
+          <p class="contact-intro">Tell us about your business and what you need help with, whether that's accounting, reporting, ERP, AI agents or all of them together. The right person from our team will get in touch.</p>
+
+          <!-- NOT CONNECTED YET: needs a form backend that emails each enquiry to the right inbox. -->
+          <form class="contact-form" action="#" method="post" novalidate>
+            <p class="form-key"><span class="req" aria-hidden="true">*</span> Required</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="c-first">First name <span class="req" aria-hidden="true">*</span></label>
+                <input id="c-first" name="first_name" type="text" autocomplete="given-name" required>
+                <p class="field-error" id="c-first-err"></p>
+              </div>
+              <div class="field">
+                <label for="c-last">Last name <span class="req" aria-hidden="true">*</span></label>
+                <input id="c-last" name="last_name" type="text" autocomplete="family-name" required>
+                <p class="field-error" id="c-last-err"></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="c-email">Work email <span class="req" aria-hidden="true">*</span></label>
+                <input id="c-email" name="email" type="email" autocomplete="email" required>
+                <p class="field-error" id="c-email-err"></p>
+              </div>
+              <div class="field">
+                <label for="c-phone">Phone <span class="optional">(optional)</span></label>
+                <input id="c-phone" name="phone" type="tel" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="c-company">Company name <span class="req" aria-hidden="true">*</span></label>
+                <input id="c-company" name="company" type="text" autocomplete="organization" required>
+                <p class="field-error" id="c-company-err"></p>
+              </div>
+              <div class="field">
+                <label for="c-website">Company website <span class="optional">(optional)</span></label>
+                <input id="c-website" name="website" type="url" inputmode="url" placeholder="https://">
+                <p class="field-error" id="c-website-err"></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="c-country">Country <span class="req" aria-hidden="true">*</span></label>
+                <select id="c-country" name="country" autocomplete="country-name" required>
+                  <option value="">Choose a country</option>
+                  <option>USA</option>
+                  <option>Canada</option>
+                  <option>Other</option>
+                </select>
+                <p class="field-error" id="c-country-err"></p>
+              </div>
+              <div class="field">
+                <label for="c-industry">Industry <span class="optional">(optional)</span></label>
+                <select id="c-industry" name="industry">
+                  <option value="">Choose an industry</option>
+                  <option>Manufacturing</option>
+                  <option>Project-based business</option>
+                  <option>Services</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="c-size">Company size <span class="optional">(optional)</span></label>
+                <select id="c-size" name="company_size">
+                  <option value="">Choose a size</option>
+                  <option>1 to 10 employees</option>
+                  <option>11 to 50 employees</option>
+                  <option>51 to 200 employees</option>
+                  <option>201 to 500 employees</option>
+                  <option>More than 500 employees</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="c-system">Current accounting or ERP system <span class="optional">(optional)</span></label>
+                <select id="c-system" name="system">
+                  <option value="">Choose a system</option>
+                  <option>QuickBooks Online</option>
+                  <option>Business Central</option>
+                  <option>NetSuite</option>
+                  <option>Other</option>
+                  <option>Not sure</option>
+                </select>
+              </div>
+            </div>
+
+            <fieldset class="field check-group" id="c-help" aria-describedby="c-help-err">
+              <legend>What can we help with? <span class="req" aria-hidden="true">*</span> <span class="optional">Choose all that apply</span></legend>
+              <div class="check-grid">
+                <label class="check"><input type="checkbox" name="help" value="Accounting and bookkeeping"> Accounting and bookkeeping</label>
+                <label class="check"><input type="checkbox" name="help" value="Payroll and tax compliance"> Payroll and tax compliance</label>
+                <label class="check"><input type="checkbox" name="help" value="US sales and use tax"> US sales and use tax</label>
+                <label class="check"><input type="checkbox" name="help" value="Data and analytics (Power BI)"> Data and analytics (Power BI)</label>
+                <label class="check"><input type="checkbox" name="help" value="ERP implementation (Business Central)"> ERP implementation (Business Central)</label>
+                <label class="check"><input type="checkbox" name="help" value="AI agents and automation"> AI agents and automation</label>
+                <label class="check"><input type="checkbox" name="help" value="Business consulting"> Business consulting</label>
+                <label class="check"><input type="checkbox" name="help" value="Not sure yet"> Not sure yet</label>
+              </div>
+              <p class="field-error" id="c-help-err"></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="c-more">Tell us more <span class="optional">(optional)</span></label>
+              <textarea id="c-more" name="message" rows="5" placeholder="Your current setup, what's not working and what you'd like to achieve"></textarea>
+            </div>
+
+            <div class="field field-check">
+              <input id="c-consent" name="consent" type="checkbox" required>
+              <label for="c-consent">I agree that OGS may use these details to respond to my enquiry, as described in the <a href="privacy.html">privacy policy</a>. <span class="req" aria-hidden="true">*</span></label>
+              <p class="field-error" id="c-consent-err"></p>
+            </div>
+
+            <div class="form-foot">
+              <button class="btn btn-orange" type="submit">Request a consultation</button>
+              <p class="form-note">No obligation. We'll use your details only to respond to your enquiry.</p>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <!-- Shown in place of the form once it is submitted -->
+          <div class="contact-thanks" tabindex="-1" hidden>
+            <h2>Thanks, we've received your enquiry</h2>
+            <p>A member of our team will get back to you within 24 hours to arrange a conversation. In the meantime, you can see how our service lines work together.</p>
+            <p><span class="ph">[PLACEHOLDER: form backend] Not sent yet: the form is not connected to an inbox.</span></p>
+            <a class="arrow-link" href="what-we-do.html"><span class="arrow" aria-hidden="true"></span>See what we do</a>
+          </div>
+        </div>
+
+        <!-- Numbered because these are steps in order -->
+        <aside class="next-panel" aria-labelledby="next-title">
+          <h2 id="next-title">What happens next</h2>
+          <ol class="next-steps">
+            <li>
+              <h3>We'll get back to you within 24 hours</h3>
+              <p>A member of our team reads your details and contacts you to arrange a conversation.</p>
+            </li>
+            <li>
+              <h3>We learn how your business runs</h3>
+              <p>We start with what you need, not our service menu: your systems, your month-end, your reporting and where time is being lost.</p>
+            </li>
+            <li>
+              <h3>We recommend the right setup</h3>
+              <p>We show you which services fit, and how to work with us: end-to-end accounting, long-term retained support, or dedicated full-time team members.</p>
+            </li>
+            <li>
+              <h3>We manage your onboarding</h3>
+              <p>Structured onboarding, documented handoffs and a dedicated Client Account Manager from day one.</p>
+            </li>
+          </ol>
+          <p class="next-foot">Supporting SMBs across the USA and Canada, covering every time zone from EST to PST.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== Not a business enquiry? Three linked cards (Join us style) ===== -->
+    <section class="section paper-deep">
+      <div class="grid split-section">
+        <h2>Not a business enquiry?</h2>
+      </div>
+      <div class="grid link-cards">
+        <a class="link-card" href="join-us.html">
+          <span class="link-card-label">Careers</span>
+          <span class="link-card-title">Looking for a job?</span>
+          <span class="link-card-text">See our open roles in Chennai and Bangalore and apply online.</span>
+          <span class="link-card-go" aria-hidden="true"></span>
+        </a>
+        <a class="link-card link-card-dark" href="fraud-notice.html">
+          <span class="link-card-label">Recruitment fraud</span>
+          <span class="link-card-title">Received a job offer from OGS?</span>
+          <span class="link-card-text">OGS never charges fees at any stage of hiring. Read our recruitment fraud notice to check that an offer is genuine before you reply.</span>
+          <span class="link-card-go" aria-hidden="true"></span>
+        </a>
+        <div class="link-card link-card-static">
+          <span class="link-card-label">Everything else</span>
+          <span class="link-card-title">General questions</span>
+          <span class="link-card-text">For anything else, email us at <span class="ph">[PLACEHOLDER: general email]</span>.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Where our teams work ===== -->
+    <section class="section paper">
+      <div class="grid split-section">
+        <h2>Where our teams work</h2>
+        <div class="split-body">
+          <p>Teams work day, mid and night shifts, so someone is available during your working day.</p>
+          <dl class="fact-list">
+            <div><dt>GDC Chennai</dt><dd>Chennai, Tamil Nadu<br><span class="ph">[PLACEHOLDER: full office address]</span></dd></div>
+            <div><dt>GDC Bangalore</dt><dd>Bengaluru, Karnataka<br><span class="ph">[PLACEHOLDER: full office address]</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="bleed-pair centres">
+        <figure>
+          <!-- Collage of the Chennai centre, same rectangle as before; hovering or tapping a photo enlarges it -->
+          <div class="gdc-collage is-pair">
+            <img tabindex="0" src="assets/images/gdc-chennai-building.jpg" width="1791" height="1080" loading="lazy" decoding="async" alt="The glass-fronted building that houses GDC Chennai">
+            <img tabindex="0" src="assets/images/gdc-chennai-workspace.webp" width="1920" height="1279" loading="lazy" decoding="async" alt="The open-plan floor at GDC Chennai, with rows of desks and planters under linear lights">
+          </div>
+          <figcaption>GDC Chennai</figcaption>
+        </figure>
+        <figure>
+          <!-- Square collage of the Bangalore centre; hovering a photo pops it out a little -->
+          <div class="gdc-collage">
+            <img class="is-wide" tabindex="0" src="assets/images/gdc-bangalore-building.jpg" width="1500" height="1140" loading="lazy" decoding="async" alt="The building that houses GDC Bangalore, a glass-fronted office block, at dusk">
+            <img tabindex="0" src="assets/images/gdc-bangalore-lounge.jpg" width="1200" height="756" loading="lazy" decoding="async" alt="An open lounge with colourful sofas where colleagues work on laptops and tablets">
+            <img tabindex="0" src="assets/images/gdc-bangalore-workspace.jpg" width="1440" height="960" loading="lazy" decoding="async" alt="A breakout area beside glass-walled workspaces, with people working on laptops and phones">
+          </div>
+          <figcaption>GDC Bangalore</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Platforms strip (same as Home; the copy lists five platforms, so Avalara is left out here) ===== -->
+    <section class="section paper-deep platforms">
+      <div class="logo-strip" data-marquee>
+        <h2 class="logo-strip-title">We work in the platforms you already use</h2>
+        <div class="logo-viewport">
+        <div class="logo-track">
+          <ul class="logo-set" aria-label="Platforms">
+            <li class="logo-item"><img src="assets/platforms/business-central.svg" width="96" height="96" alt="" loading="lazy"><span>Business Central</span></li>
+            <li class="logo-item"><img src="assets/platforms/power-bi.svg" width="48" height="48" alt="" loading="lazy"><span>Power BI</span></li>
+            <li class="logo-item logo-text"><span>NetSuite</span></li>
+            <li class="logo-item logo-wide"><img src="assets/platforms/quickbooks-online.svg" width="777" height="205" alt="QuickBooks Online" loading="lazy"></li>
+            <li class="logo-item"><img src="assets/platforms/power-platform.svg" width="96" height="96" alt="" loading="lazy"><span>Power Platform</span></li>
+          </ul>
+          <ul class="logo-set" aria-hidden="true">
+            <li class="logo-item"><img src="assets/platforms/business-central.svg" width="96" height="96" alt="" loading="lazy"><span>Business Central</span></li>
+            <li class="logo-item"><img src="assets/platforms/power-bi.svg" width="48" height="48" alt="" loading="lazy"><span>Power BI</span></li>
+            <li class="logo-item logo-text"><span>NetSuite</span></li>
+            <li class="logo-item logo-wide"><img src="assets/platforms/quickbooks-online.svg" width="777" height="205" alt="" loading="lazy"></li>
+            <li class="logo-item"><img src="assets/platforms/power-platform.svg" width="96" height="96" alt="" loading="lazy"><span>Power Platform</span></li>
+          </ul>
+        </div>
+        </div>
+        <button class="marquee-toggle" type="button" aria-pressed="false">
+          <span class="marquee-toggle-icon" aria-hidden="true"></span>
+          <span class="sr-only">Pause the moving logos</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="grid footer-cols">
+      <div class="footer-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="what-we-do.html">What we do</a></li>
+          <li><a href="about.html">Who we are</a></li>
+          <li><a href="life-at-ogs.html">Life at OGS</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Join us</h2>
+        <ul>
+          <li><a href="join-us.html">Open roles</a></li>
+          <li><a href="hiring-faq.html">Hiring and FAQ</a></li>
+          <li><a href="fraud-notice.html">Recruitment fraud notice</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-details">
+        <h2>Company details</h2>
+        <p class="ph ph-on-dark">[PLACEHOLDER: registered company name]</p>
+        <p class="ph ph-on-dark">[PLACEHOLDER: HR email]</p>
+        <p class="ph ph-on-dark">[PLACEHOLDER: general email]</p>
+      </div>
+    </div>
+    <div class="grid footer-base">
+      <p>&copy; <span data-year>2026</span> Onward Global Solutions</p>
+      <a class="footer-logo" href="index.html">
+        <img src="assets/ogs-logo-horizontal-white.svg" width="353" height="42" alt="Onward Global Solutions, home">
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
